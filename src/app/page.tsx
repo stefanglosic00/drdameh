@@ -165,7 +165,7 @@ const Home = () => {
                  
                  {/* MAIN DOCTOR IMAGE */}
                  <Image 
-                   src="/image1.jpg" 
+                   src="/hero.jpg" 
                    alt="Dr. Ghassan Pascal Dameh" 
                    fill 
                    sizes="(max-width: 768px) 100vw, 50vw"
